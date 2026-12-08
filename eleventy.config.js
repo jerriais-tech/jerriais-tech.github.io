@@ -17,6 +17,7 @@ export default async function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy({ "content/pronunciation.js": "pronunciation.js" });
   eleventyConfig.addPassthroughCopy({ "CNAME": "CNAME" });
+  eleventyConfig.addPassthroughCopy({ "content/images": "images" });
 
   // Utility: strip diacritics and uppercase for normalised sort/grouping
   const normalise = (s) =>

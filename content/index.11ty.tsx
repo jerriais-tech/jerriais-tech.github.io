@@ -25,6 +25,46 @@ export default function render(_data: unknown) {
         </div>
       </div>
 
+      {/* Book */}
+      <div className="max-w-screen-xl mx-auto px-4">
+        <div className="flex flex-col sm:flex-row items-center sm:items-start gap-8 bg-gray-50 rounded-2xl p-6 sm:p-8">
+          <a href="https://shop.jerriais.tech/b/ljpt" className="shrink-0">
+            <img
+              src="/images/le-jerriais-pour-tous.jpg"
+              alt="Cover of Lé Jèrriais Pour Tous by Paul W. Birt"
+              width={400}
+              height={567}
+              className="w-40 h-auto rounded shadow-md"
+            />
+          </a>
+          <div className="flex flex-col">
+            <p className="text-xs font-semibold tracking-widest uppercase text-gray-500 mb-2">
+              New digital edition
+            </p>
+            <h2 className="text-2xl font-bold mb-1">Lé Jèrriais Pour Tous</h2>
+            <p className="text-gray-600 mb-4">
+              <em>A Complete Course on the Jersey Language</em> · by Paul W.
+              Birt
+            </p>
+            <p className="text-gray-600 mb-6">
+              The classic self-study course in Jèrriais, first published by Le
+              Don Balleine in 1985, is now available as a searchable PDF. It has
+              20 lessons with exercises, reading passages and a full vocabulary.
+            </p>
+            <a
+              href="https://shop.jerriais.tech/b/ljpt"
+              className="self-start inline-block text-white bg-blue-600 hover:bg-blue-700 rounded-lg text-sm px-5 py-2.5 font-medium"
+            >
+              Buy the book
+            </a>
+            <p className="text-sm text-gray-500 mt-4">
+              Sold under licence from Le Don Balleine. Proceeds support
+              Jèrriais Tech's work.
+            </p>
+          </div>
+        </div>
+      </div>
+
       {/* Projects */}
       <div className="max-w-screen-xl mx-auto px-4 py-16">
         <h2 className="text-2xl font-bold pb-2 mb-8 border-b border-gray-200">
